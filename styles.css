@@ -1184,3 +1184,1111 @@ h2 {
       rgba(255,255,255,.38) 100%);
   }
 }
+
+/* =========================================================
+   V6 refinement layer
+   Consistent section numbering, stronger navigation contrast,
+   and clearer visual separation between page sections.
+   ========================================================= */
+
+:root {
+  --section-title-size: clamp(1.95rem, 2.7vw, 3.05rem);
+  --section-number-size: clamp(3rem, 4.4vw, 4.45rem);
+  --navy-deep: #0b1b2f;
+  --navy-panel: #102844;
+  --warm-paper: #f4efe6;
+  --warm-line: #ded2bf;
+  --warm-accent: #c49a57;
+}
+
+/* One shared heading system for Sections 1–7. */
+.section-lead {
+  display: grid;
+  grid-template-columns: 78px minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+  margin-bottom: 58px;
+}
+
+.section-lead .section-number {
+  margin: -0.08em 0 0;
+  font-size: var(--section-number-size);
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.section-lead .eyebrow {
+  margin-bottom: 12px;
+}
+
+.section-lead h2 {
+  width: 100%;
+  max-width: 760px;
+  margin-bottom: 0;
+  font-size: var(--section-title-size) !important;
+}
+
+.approach-intro .section-lead,
+.featured-copy .section-lead,
+.engage-copy .section-lead {
+  margin-bottom: 30px;
+}
+
+.about .section-lead,
+.insights-header .section-lead {
+  margin-bottom: 0;
+}
+
+.featured-copy .section-lead {
+  grid-template-columns: 68px minmax(0, 1fr);
+}
+
+.featured-title > span,
+.featured-title > em {
+  display: block;
+}
+
+/* High-contrast navigation theme. */
+.site-header {
+  background: rgba(11, 27, 47, .94);
+  border-bottom: 1px solid rgba(196, 154, 87, .38);
+  box-shadow: 0 12px 32px rgba(8, 20, 36, .12);
+  color: var(--white);
+}
+
+.site-header .brand,
+.site-header .primary-nav a {
+  color: var(--white);
+}
+
+.site-header .brand {
+  text-shadow: 0 1px 18px rgba(255, 255, 255, .08);
+}
+
+.site-header .primary-nav a::after {
+  height: 2px;
+  bottom: -10px;
+  background: var(--warm-accent);
+}
+
+.site-header .nav-cta {
+  border-color: rgba(255, 255, 255, .16);
+  background: var(--warm-accent);
+  color: var(--navy-deep);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, .16);
+}
+
+.site-header .nav-cta:hover {
+  background: #d3ad6c;
+}
+
+.site-header .menu-toggle span:not(.sr-only) {
+  background: var(--white);
+}
+
+/* A warm, image-backed sector section breaks up the blue/white rhythm. */
+.sectors {
+  position: relative;
+  overflow: hidden;
+  background:
+    linear-gradient(110deg, rgba(244, 239, 230, .99) 0%, rgba(248, 244, 237, .96) 56%, rgba(240, 232, 219, .93) 100%);
+}
+
+.sectors::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("assets/principle-integrated.svg") right 3% center / min(600px, 48vw) auto no-repeat;
+  opacity: .09;
+  filter: grayscale(.25) sepia(.16) saturate(.7);
+  pointer-events: none;
+}
+
+.sectors > .container {
+  position: relative;
+  z-index: 1;
+}
+
+.sectors .section-number,
+.sectors .eyebrow,
+.sectors .sector-card-head > span,
+.sectors .sector-card-head svg {
+  color: #8b642b;
+  stroke: #8b642b;
+}
+
+.sectors .sector-card {
+  border-color: var(--warm-line);
+  background: rgba(255, 255, 255, .82);
+  box-shadow: 0 12px 34px rgba(73, 52, 25, .045);
+}
+
+.sectors .sector-card:hover {
+  border-color: #c9b48f;
+  box-shadow: 0 22px 48px rgba(73, 52, 25, .10);
+}
+
+.sectors .sector-card::after {
+  background: rgba(196, 154, 87, .13);
+}
+
+.sectors .sector-focus span {
+  border-color: #d9c9ac;
+  background: rgba(255, 252, 247, .9);
+  color: #755322;
+}
+
+/* Keep the image-backed About strip distinct and bring its heading
+   into the same numbering system. */
+.about .section-number {
+  color: #d7ad68;
+}
+
+.about .eyebrow {
+  color: #cfe2f7;
+}
+
+.about .section-lead h2 {
+  color: var(--white);
+}
+
+/* Give Insights a cleaner neutral surface after the dark About strip. */
+.insights {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #fbfcfe 0%, #f2f6fa 100%);
+}
+
+.insights::before {
+  content: "";
+  position: absolute;
+  width: min(720px, 58vw);
+  aspect-ratio: 1.45;
+  right: -150px;
+  top: -70px;
+  background: url("assets/architecture.svg") center / contain no-repeat;
+  opacity: .035;
+  filter: grayscale(1);
+  pointer-events: none;
+}
+
+.insights > .container {
+  position: relative;
+  z-index: 1;
+}
+
+.insight-card {
+  background: rgba(255, 255, 255, .82);
+  backdrop-filter: blur(4px);
+}
+
+/* Prevent sticky navigation from covering anchored headings. */
+main section[id] {
+  scroll-margin-top: 88px;
+}
+
+@media (max-width: 1020px) {
+  .site-header .primary-nav.is-open {
+    background: rgba(11, 27, 47, .985);
+    border-bottom-color: rgba(196, 154, 87, .35);
+  }
+
+  .site-header .primary-nav.is-open a {
+    color: var(--white);
+    border-bottom-color: rgba(255, 255, 255, .12);
+  }
+
+  .sectors::before {
+    background-size: min(580px, 70vw) auto;
+    opacity: .07;
+  }
+}
+
+@media (max-width: 680px) {
+  :root {
+    --section-title-size: clamp(1.72rem, 7.5vw, 2.3rem);
+    --section-number-size: clamp(2.65rem, 12vw, 3.35rem);
+  }
+
+  .section-lead,
+  .featured-copy .section-lead {
+    grid-template-columns: 52px minmax(0, 1fr);
+    gap: 16px;
+    margin-bottom: 40px;
+  }
+
+  .approach-intro .section-lead,
+  .featured-copy .section-lead,
+  .engage-copy .section-lead {
+    margin-bottom: 26px;
+  }
+
+  .about .section-lead,
+  .insights-header .section-lead {
+    margin-bottom: 0;
+  }
+
+  .sectors::before {
+    background-position: right -120px top 120px;
+    background-size: 430px auto;
+    opacity: .055;
+  }
+
+  .insights::before {
+    width: 520px;
+    right: -300px;
+    top: 20px;
+  }
+}
+
+
+/* =========================================================
+   V7 refinement layer
+   Featured-title containment, brighter Sectors treatment,
+   consistent blue section numbers, and an interactive Insights carousel.
+   ========================================================= */
+
+/* Keep every main section number in the same established Kopac blue. */
+.section-number,
+.sectors .section-number,
+.about .section-number {
+  color: var(--blue) !important;
+}
+
+.about .section-number {
+  text-shadow: 0 0 24px rgba(111, 174, 239, .22);
+}
+
+/* Section 3: force the editorial line break after “framed” and
+   prevent the title from pushing into the readiness visual. */
+.featured-copy .section-lead h2.featured-title {
+  max-width: 560px;
+  font-size: clamp(1.9rem, 2.35vw, 2.7rem) !important;
+  line-height: 1.04;
+}
+
+.featured-title > span,
+.featured-title > em {
+  white-space: normal !important;
+}
+
+.featured-title > em {
+  margin-top: .22em;
+}
+
+/* Brighter, more distinctive Section 4 palette. */
+.sectors {
+  background:
+    radial-gradient(circle at 88% 18%, rgba(63, 156, 255, .14), transparent 30%),
+    linear-gradient(120deg, #effaf7 0%, #f9fcfb 46%, #dff3ee 100%);
+}
+
+.sectors::before {
+  opacity: .105;
+  filter: grayscale(.15) saturate(.9) hue-rotate(105deg);
+}
+
+.sectors::after {
+  content: "";
+  position: absolute;
+  width: 430px;
+  height: 430px;
+  left: -180px;
+  bottom: -250px;
+  border-radius: 50%;
+  background: rgba(48, 166, 146, .11);
+  pointer-events: none;
+}
+
+.sectors .eyebrow {
+  color: #147a6c;
+}
+
+.sectors .sector-card-head > span,
+.sectors .sector-card-head svg {
+  color: #168878;
+  stroke: #168878;
+}
+
+.sectors .sector-card {
+  border-color: #c5e1db;
+  background: rgba(255, 255, 255, .88);
+  box-shadow: 0 14px 36px rgba(15, 104, 91, .055);
+}
+
+.sectors .sector-card:hover {
+  border-color: #73b7aa;
+  box-shadow: 0 24px 54px rgba(15, 104, 91, .14);
+}
+
+.sectors .sector-card::after {
+  background: rgba(45, 174, 151, .13);
+}
+
+.sectors .sector-focus span {
+  border-color: #bddbd5;
+  background: rgba(246, 253, 251, .94);
+  color: #126b60;
+}
+
+/* Brighter navigation call-to-action against the dark header. */
+.site-header .nav-cta {
+  border-color: rgba(255, 255, 255, .24);
+  background: #58b7ff;
+  color: #071a2e;
+  box-shadow: 0 12px 28px rgba(47, 156, 246, .32);
+}
+
+.site-header .nav-cta:hover {
+  background: #82ccff;
+  box-shadow: 0 16px 34px rgba(47, 156, 246, .42);
+}
+
+/* Section 6: manual carousel. Manual movement is calmer and more
+   accessible than auto-scrolling for long editorial headlines. */
+.insights-tools {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 22px;
+}
+
+.insight-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.insight-arrow {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #c8d8e8;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .92);
+  color: var(--blue-dark);
+  font-size: 1rem;
+  transition: transform .25s ease, background .25s ease, color .25s ease, border-color .25s ease, box-shadow .25s ease;
+}
+
+.insight-arrow:hover:not(:disabled) {
+  transform: translateY(-2px);
+  border-color: var(--blue);
+  background: var(--blue);
+  color: white;
+  box-shadow: 0 10px 24px rgba(47, 104, 176, .22);
+}
+
+.insight-arrow:disabled {
+  opacity: .35;
+  cursor: not-allowed;
+}
+
+.insight-status {
+  min-width: 66px;
+  color: var(--ink-soft);
+  text-align: center;
+  font-size: .68rem;
+  font-weight: 800;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  font-variant-numeric: tabular-nums;
+}
+
+.insight-carousel {
+  --insight-gap: 22px;
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: calc((100% - (var(--insight-gap) * 2)) / 3);
+  gap: var(--insight-gap);
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scroll-behavior: smooth;
+  scroll-snap-type: inline mandatory;
+  scrollbar-width: none;
+  padding: 4px 2px 24px;
+  touch-action: pan-x;
+}
+
+.insight-carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.insight-carousel:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 8px;
+}
+
+.insight-carousel .insight-card {
+  min-width: 0;
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  transition-duration: .55s;
+}
+
+.insight-carousel .insight-card:hover {
+  transform: translateY(-7px);
+}
+
+@media (max-width: 1020px) {
+  .featured-copy .section-lead h2.featured-title {
+    max-width: 680px;
+    font-size: clamp(2rem, 4vw, 3rem) !important;
+  }
+
+  .insight-carousel {
+    grid-auto-columns: calc((100% - var(--insight-gap)) / 2);
+  }
+}
+
+@media (max-width: 680px) {
+  .featured-copy .section-lead h2.featured-title {
+    max-width: none;
+    font-size: clamp(1.75rem, 8vw, 2.35rem) !important;
+  }
+
+  .insights-header {
+    gap: 28px;
+  }
+
+  .insights-tools {
+    width: 100%;
+    align-items: flex-start;
+  }
+
+  .insight-controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .insight-carousel {
+    grid-auto-columns: 88%;
+  }
+
+  .sectors::after {
+    width: 300px;
+    height: 300px;
+    left: -170px;
+    bottom: -170px;
+  }
+}
+
+/* =========================================================
+   V8 refinement layer
+   Number-free section/card system, refreshed Section 4/5
+   colour separation and a seamless auto-looping Insights rail.
+   ========================================================= */
+
+/* Remove all decorative numbering and reclaim the space it occupied. */
+.section-number,
+.card-sequence {
+  display: none !important;
+}
+
+.section-lead,
+.featured-copy .section-lead {
+  display: block;
+  margin-bottom: 52px;
+}
+
+.approach-intro .section-lead,
+.featured-copy .section-lead,
+.engage-copy .section-lead {
+  margin-bottom: 30px;
+}
+
+.about .section-lead,
+.insights-header .section-lead {
+  margin-bottom: 0;
+}
+
+.glance-card li {
+  grid-template-columns: 1fr;
+}
+
+.practice-card-top {
+  justify-content: flex-start;
+}
+
+.approach .principle {
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.readiness-path li {
+  grid-template-columns: 1fr;
+}
+
+.sector-card-head {
+  justify-content: flex-end;
+}
+
+/* Section 4 now inherits the image-backed, dark treatment previously
+   used by Section 5. The cards remain readable as quiet glass panels. */
+.sectors {
+  position: relative;
+  overflow: hidden;
+  color: var(--white);
+  background:
+    linear-gradient(90deg, rgba(11,24,42,.88) 0%, rgba(16,41,71,.66) 46%, rgba(12,31,53,.88) 100%),
+    url("assets/about-strip.svg") center center / cover no-repeat;
+}
+
+.sectors::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 86% 12%, rgba(88,183,255,.16), transparent 30%),
+    linear-gradient(180deg, rgba(255,255,255,.045), rgba(255,255,255,0));
+  opacity: 1;
+  filter: none;
+  pointer-events: none;
+}
+
+.sectors::after {
+  content: "";
+  position: absolute;
+  width: 520px;
+  height: 520px;
+  left: -250px;
+  bottom: -350px;
+  border-radius: 50%;
+  background: rgba(88,183,255,.10);
+  pointer-events: none;
+}
+
+.sectors > .container {
+  position: relative;
+  z-index: 1;
+}
+
+.sectors .section-lead h2,
+.sectors .section-lead h2 em,
+.sectors .pull-quote p {
+  color: var(--white);
+}
+
+.sectors .eyebrow,
+.sectors .sector-card-head svg,
+.sectors .pull-quote > span {
+  color: #8dceff;
+  stroke: #8dceff;
+}
+
+.sectors .sector-card {
+  border-color: rgba(190,219,246,.24);
+  background: rgba(8,27,49,.68);
+  box-shadow: 0 18px 42px rgba(2,12,24,.15);
+  backdrop-filter: blur(8px);
+}
+
+.sectors .sector-card:hover {
+  border-color: rgba(141,206,255,.66);
+  background: rgba(14,43,75,.84);
+  box-shadow: 0 28px 62px rgba(2,12,24,.30);
+}
+
+.sectors .sector-card::after {
+  background: rgba(88,183,255,.12);
+}
+
+.sectors .sector-card h3 {
+  color: var(--white);
+}
+
+.sectors .sector-card p {
+  color: rgba(224,237,249,.82);
+}
+
+.sectors .sector-focus span {
+  border-color: rgba(169,211,246,.28);
+  background: rgba(255,255,255,.07);
+  color: #d8edff;
+}
+
+.sectors .pull-quote cite {
+  color: rgba(215,233,249,.68);
+}
+
+/* Section 5 receives a fresh blue-mist treatment within the same theme,
+   creating a clear transition after the dark Section 4 strip. */
+.about {
+  position: relative;
+  overflow: hidden;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 88% 22%, rgba(47,104,176,.18), transparent 29%),
+    linear-gradient(125deg, #dcecff 0%, #f5f9fe 52%, #cbdff5 100%);
+}
+
+.about::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("assets/architecture.svg") right -70px center / min(700px, 56vw) auto no-repeat;
+  opacity: .075;
+  filter: grayscale(1) contrast(.9);
+  pointer-events: none;
+}
+
+.about .container {
+  position: relative;
+  z-index: 1;
+}
+
+.about .section-lead h2 {
+  color: var(--ink);
+}
+
+.about .eyebrow {
+  color: var(--blue-dark);
+}
+
+.about-copy p {
+  color: var(--ink-soft);
+}
+
+/* Section 6 — continuous five-card loop. Three cards show at once on
+   desktop, two on tablet and one on mobile. Hover/focus pauses movement. */
+.insights-tools {
+  gap: 18px;
+}
+
+.insight-controls {
+  gap: 8px;
+}
+
+.insight-arrow {
+  width: 36px;
+  height: 36px;
+  font-size: .9rem;
+}
+
+.insight-arrow:disabled {
+  opacity: 1;
+  cursor: pointer;
+}
+
+.insight-status {
+  display: none;
+}
+
+.insight-carousel {
+  --insight-gap: 22px;
+  position: relative;
+  display: block;
+  overflow-x: auto;
+  overflow-y: visible;
+  padding: 12px 2px 34px;
+  scroll-snap-type: none;
+  scroll-behavior: auto;
+  scrollbar-width: none;
+  overscroll-behavior-inline: contain;
+  touch-action: pan-x;
+}
+
+.insight-track {
+  display: flex;
+  align-items: stretch;
+  gap: var(--insight-gap);
+  width: max-content;
+  will-change: transform;
+}
+
+.insight-carousel .insight-card {
+  position: relative;
+  flex: 0 0 var(--insight-card-width, 360px);
+  min-height: 330px;
+  overflow: hidden;
+  isolation: isolate;
+  scroll-snap-align: none;
+  border-color: #ccdae8;
+  background:
+    linear-gradient(145deg, rgba(255,255,255,.96), rgba(242,247,252,.91));
+  box-shadow: 0 14px 34px rgba(24,60,103,.07);
+  cursor: default;
+  transition:
+    transform .5s cubic-bezier(.22,.61,.36,1),
+    box-shadow .5s cubic-bezier(.22,.61,.36,1),
+    border-color .45s ease,
+    background .45s ease;
+}
+
+.insight-carousel .insight-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 4px;
+  z-index: -1;
+  background: linear-gradient(90deg, var(--blue-dark), #58b7ff, #b7dcf8);
+  transform: scaleX(.18);
+  transform-origin: left;
+  transition: transform .55s cubic-bezier(.22,.61,.36,1);
+}
+
+.insight-carousel .insight-card::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 190px;
+  height: 190px;
+  right: -110px;
+  bottom: -120px;
+  border-radius: 50%;
+  background: rgba(88,183,255,.11);
+  transition: transform .65s cubic-bezier(.22,.61,.36,1), background .45s ease;
+}
+
+.insight-carousel .insight-card:hover,
+.insight-carousel .insight-card:focus-within {
+  transform: translateY(-10px) scale(1.012);
+  border-color: #8bb9e0;
+  background: #fff;
+  box-shadow: 0 28px 62px rgba(24,60,103,.17);
+}
+
+.insight-carousel .insight-card:hover::before,
+.insight-carousel .insight-card:focus-within::before {
+  transform: scaleX(1);
+}
+
+.insight-carousel .insight-card:hover::after,
+.insight-carousel .insight-card:focus-within::after {
+  transform: scale(1.35) translate(-8px, -8px);
+  background: rgba(88,183,255,.17);
+}
+
+.insight-carousel .insight-card > p,
+.insight-carousel .insight-card h3,
+.insight-carousel .insight-card a {
+  position: relative;
+  z-index: 1;
+}
+
+.insight-carousel .insight-card > p {
+  transition: letter-spacing .4s ease, color .4s ease;
+}
+
+.insight-carousel .insight-card:hover > p,
+.insight-carousel .insight-card:focus-within > p {
+  color: var(--blue-dark);
+  letter-spacing: .17em;
+}
+
+.insight-carousel .insight-card a span {
+  display: inline-block;
+  transition: transform .35s ease;
+}
+
+.insight-carousel .insight-card:hover a span,
+.insight-carousel .insight-card:focus-within a span {
+  transform: translate(4px, -3px);
+}
+
+@media (max-width: 1020px) {
+  .about::before {
+    background-size: 760px auto;
+    background-position: right -260px center;
+  }
+}
+
+@media (max-width: 680px) {
+  .section-lead,
+  .featured-copy .section-lead {
+    display: block;
+    margin-bottom: 38px;
+  }
+
+  .approach .principle {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .sectors::after {
+    width: 320px;
+    height: 320px;
+    left: -190px;
+    bottom: -220px;
+  }
+
+  .about::before {
+    background-size: 540px auto;
+    background-position: right -310px center;
+    opacity: .055;
+  }
+
+  .insight-carousel {
+    --insight-gap: 16px;
+    padding-bottom: 28px;
+  }
+
+  .insight-carousel .insight-card {
+    min-height: 310px;
+  }
+}
+
+
+/* =========================================================
+   V9 refinement layer
+   Editorial image carousel, light sector cards, patterned form,
+   and a clearer navigation call-to-action.
+   ========================================================= */
+
+/* A brighter, more premium call-to-action in the dark navigation. */
+.site-header .nav-cta {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,.34);
+  background: linear-gradient(135deg, #ffcf5a 0%, #f1aa2d 100%);
+  color: #10233d;
+  box-shadow: 0 12px 28px rgba(226,153,34,.28);
+}
+
+.site-header .nav-cta::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(110deg, transparent 20%, rgba(255,255,255,.42) 48%, transparent 74%);
+  transform: translateX(-135%);
+  transition: transform .65s ease;
+}
+
+.site-header .nav-cta:hover {
+  background: linear-gradient(135deg, #ffdc7a 0%, #f7bd43 100%);
+  color: #091a2e;
+  box-shadow: 0 17px 36px rgba(226,153,34,.38);
+}
+
+.site-header .nav-cta:hover::before {
+  transform: translateX(135%);
+}
+
+/* Keep the dark section atmosphere, but make its cards crisp and light. */
+.sectors .sector-card {
+  border-color: rgba(215,230,243,.92);
+  background: rgba(251,253,255,.94);
+  box-shadow: 0 18px 44px rgba(1,12,27,.22);
+  backdrop-filter: blur(10px);
+}
+
+.sectors .sector-card:hover {
+  border-color: #a7cae7;
+  background: #ffffff;
+  box-shadow: 0 30px 68px rgba(1,12,27,.34);
+}
+
+.sectors .sector-card::after {
+  background: rgba(74,151,213,.10);
+}
+
+.sectors .sector-card h3 {
+  color: var(--ink);
+}
+
+.sectors .sector-card p {
+  color: var(--ink-soft);
+}
+
+.sectors .sector-card-head svg {
+  stroke: var(--blue);
+}
+
+.sectors .sector-focus span {
+  border-color: #c9dced;
+  background: #f3f8fd;
+  color: var(--blue-dark);
+}
+
+/* Image-led carousel: exactly three complete cards on desktop, never a
+   clipped fourth card. Vector artwork scales cleanly at every resolution. */
+.insight-carousel {
+  --insight-gap: 24px;
+  position: relative;
+  overflow: hidden;
+  padding: 16px 2px 42px;
+  scrollbar-width: none;
+  touch-action: pan-y;
+}
+
+.insight-track {
+  display: flex;
+  align-items: stretch;
+  gap: var(--insight-gap);
+  width: max-content;
+  transform: translate3d(0,0,0);
+  transition: transform .78s cubic-bezier(.22,.61,.36,1);
+  will-change: transform;
+}
+
+.insight-track.is-jumping {
+  transition: none !important;
+}
+
+.insight-carousel .insight-card {
+  flex: 0 0 var(--insight-card-width, 360px);
+  min-height: 545px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #c8d9e8;
+  background: #fff;
+  overflow: hidden;
+  box-shadow: 0 16px 40px rgba(24,60,103,.09);
+}
+
+.insight-carousel .insight-card::before {
+  z-index: 3;
+}
+
+.insight-carousel .insight-card::after {
+  display: none;
+}
+
+.insight-media {
+  position: relative;
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  background: #173a63;
+}
+
+.insight-media::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 0;
+  height: 42%;
+  background: linear-gradient(180deg, transparent, rgba(7,25,45,.20));
+  pointer-events: none;
+}
+
+.insight-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.015);
+  transition: transform .9s cubic-bezier(.22,.61,.36,1), filter .7s ease;
+}
+
+.insight-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 30px 30px 32px;
+}
+
+.insight-body > p {
+  color: var(--blue);
+  text-transform: uppercase;
+  letter-spacing: .14em;
+  font-size: .68rem;
+  font-weight: 800;
+}
+
+.insight-body h3 {
+  margin-bottom: 26px;
+  font-family: var(--serif);
+  font-size: clamp(1.72rem, 2vw, 2.1rem);
+  line-height: 1.12;
+}
+
+.insight-body a {
+  margin-top: auto;
+  color: var(--blue-dark);
+  font-size: .72rem;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  font-weight: 800;
+}
+
+.insight-carousel .insight-card:hover,
+.insight-carousel .insight-card:focus-within {
+  transform: translateY(-10px);
+  border-color: #88b7dc;
+  box-shadow: 0 30px 70px rgba(24,60,103,.19);
+}
+
+.insight-carousel .insight-card:hover .insight-media img,
+.insight-carousel .insight-card:focus-within .insight-media img {
+  transform: scale(1.075);
+  filter: saturate(1.08) contrast(1.03);
+}
+
+.insight-arrow {
+  width: 34px;
+  height: 34px;
+  border: 1px solid #aac5dc;
+  background: rgba(255,255,255,.92);
+  color: var(--blue-dark);
+  box-shadow: 0 7px 18px rgba(24,60,103,.08);
+}
+
+.insight-arrow:hover {
+  border-color: var(--blue);
+  background: var(--blue);
+  color: #fff;
+}
+
+/* A quiet geometric illustration gives the form its own visual plane. */
+.contact-form {
+  background:
+    linear-gradient(rgba(255,255,255,.88), rgba(255,255,255,.93)),
+    url("assets/form-geometry.svg") center / cover no-repeat;
+  border-color: #b8cfe3;
+  box-shadow: 0 34px 86px rgba(24,60,103,.19);
+}
+
+.contact-form .form-header {
+  background: rgba(239,247,254,.78);
+  backdrop-filter: blur(4px);
+}
+
+.contact-form .form-grid,
+.contact-form .form-actions,
+.contact-form .form-status {
+  position: relative;
+  z-index: 1;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  background: rgba(255,255,255,.86);
+}
+
+.contact-form input:hover,
+.contact-form select:hover,
+.contact-form textarea:hover,
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  background: #fff;
+}
+
+@media (max-width: 900px) {
+  .insight-carousel {
+    --insight-gap: 18px;
+  }
+
+  .insight-carousel .insight-card {
+    min-height: 520px;
+  }
+}
+
+@media (max-width: 680px) {
+  .insights-tools {
+    width: 100%;
+    align-items: flex-start;
+  }
+
+  .insight-carousel {
+    --insight-gap: 14px;
+    padding-bottom: 32px;
+  }
+
+  .insight-carousel .insight-card {
+    min-height: 510px;
+  }
+
+  .insight-body {
+    padding: 26px 24px 28px;
+  }
+}
