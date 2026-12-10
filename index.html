@@ -3,13 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Kopac Advisory provides cyber GRC, third-party risk, vendor strategy and supply chain assurance for Australian SMEs and Victorian Government." />
+  <meta name="description" content="Kopac Advisory is a founder-led procurement, supply chain, project governance and secure systems partner for Australian SMEs." />
   <meta name="theme-color" content="#0e1c31" />
-  <title>Kopac Advisory — Cyber, Commercial & Supply Chain Counsel</title>
+  <title>Kopac Advisory — Procurement, Supply Chain &amp; Project Partner for SMEs</title>
   <link rel="preload" href="styles.css" as="style" />
   <link rel="stylesheet" href="styles.css" />
   <script src="script.js" defer></script>
-</head>
+<style>
+/* Content migration: retain existing visual system while accommodating four services. */
+@media(min-width:1021px){.practice-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}}
+.practice-card > p:not(.card-index),.practice-card .tag-list{max-height:none!important;opacity:1!important;transform:none!important;margin-top:0!important;margin-bottom:16px!important;overflow:visible!important}
+.practice-card .practice-detail:not([hidden]){max-height:none;overflow:visible}
+.practice-detail h4{margin:1em 0 .4em;font-size:.95rem}.practice-detail ul{padding-left:1.15em;list-style:disc}.practice-detail li{margin:.35em 0;line-height:1.55}
+.comparison-list{border-top:1px solid var(--line)}.comparison-row{display:grid;grid-template-columns: .8fr 1fr 1fr 1.1fr;gap:1.2rem;padding:1.4rem 0;border-bottom:1px solid var(--line)}.comparison-row h3{font-size:1.15rem}.comparison-cell strong{display:block;text-transform:uppercase;font-size:.72rem;letter-spacing:.1em;margin-bottom:.5rem}.comparison-cell p{margin:0;line-height:1.6}.comparison-kopac{color:var(--blue-dark,#235c9c);font-weight:600}
+@media(max-width:800px){.comparison-row{grid-template-columns:1fr;gap:.8rem}.comparison-cell{padding-left:.8rem;border-left:1px solid var(--line)}}
+</style></head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
 
@@ -23,12 +31,12 @@
       </button>
 
       <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
-        <a href="#practice">Practice</a>
+        <a href="#practice">Services</a>
         <a href="#approach">Approach</a>
         <a href="#engagements">Engagements</a>
-        <a href="#sectors">Sectors</a>
-        <a href="#about">About</a>
-        <a href="#insights">Insights</a>
+        <a href="#sectors">Industries</a>
+        <a href="#about">Why Kopac</a>
+        <a href="#insights">Ways to work</a>
       </nav>
 
       <a class="button button-dark nav-cta" href="#engage">Let's talk</a>
@@ -40,286 +48,34 @@
       <div class="container hero-grid">
         <div class="hero-copy reveal">
           <p class="eyebrow">Kopac Advisory</p>
-          <h1>Cyber, commercial &amp; supply chain counsel for institutions <em>that cannot afford to be wrong.</em></h1>
-          <p class="hero-intro">
-            A boutique advisory practice serving Australian SMEs and Victorian Government. Founder-led across Cyber GRC, Third-Party Risk, vendor strategy and supply chain assurance — without the layered overhead of a tier-one firm.
-          </p>
+          <h1>Your buying, suppliers and projects, <em>run properly — without hiring a full team.</em></h1>
+          <p class="hero-intro">Kopac is a founder-led partner for Australian SMEs. We look after the whole path from choosing a supplier to paying them — sourcing, contracts, supplier performance, technology and AI, risk and compliance — with independent, vendor-neutral advice. No resale, no commissions, no sales quota.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#practice">Practice at a glance <span aria-hidden="true">→</span></a>
-            <a class="text-link" href="#approach">Our approach <span aria-hidden="true">↗</span></a>
+            <a class="button button-primary" href="#practice">See what we do <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="#approach">How we work <span aria-hidden="true">↗</span></a>
           </div>
         </div>
 
         <div class="hero-visual reveal reveal-delay-1" aria-label="Modern institutional architecture representing clarity, structure and assurance">
           <img class="parallax-media" data-parallax="10" src="assets/architecture.svg" alt="Abstract modern institutional architecture in blue and white" />
-          <aside class="glance-card" aria-label="Practice at a glance">
-            <p class="card-kicker">Practice at a glance</p>
-            <p class="card-summary">Three integrated lanes.<br />One cohesive discipline.</p>
-            <ol>
-              <li><div><strong>Cyber GRC</strong><small>Governance, risk and control programs that survive scrutiny.</small></div></li>
-              <li><div><strong>Third-Party &amp; Supply Chain</strong><small>Connected cyber, commercial and supplier assurance.</small></div></li>
-              <li><div><strong>Commercial &amp; Vendor</strong><small>Procurement and contract strategy with operational teeth.</small></div></li>
-              <li><div><strong>Government &amp; SME</strong><small>Calibrated to Australian operating realities.</small></div></li>
-            </ol>
-          </aside>
+          <aside class="glance-card" aria-label="Services at a glance"><p class="card-kicker">Services at a glance</p><p class="card-summary">Four services.<br />One accountable partner.</p><ol><li><div><strong>Procurement &amp; Vendor Management</strong><small>Procurement, sourcing, commercial &amp; VMO as a service.</small></div></li><li><div><strong>Supply Chain &amp; International Sourcing</strong><small>Import, export and overseas suppliers.</small></div></li><li><div><strong>Project Governance</strong><small>PMO as a service (PMOaaS).</small></div></li><li><div><strong>Secure Systems, AI &amp; Compliance</strong><small>Secure systems and AI tools — chosen, rolled out and governed.</small></div></li></ol></aside>
         </div>
       </div>
 
-      <div class="container metrics reveal" aria-label="Practice summary">
-        <div><strong>Melbourne</strong><span>Established in Victoria</span></div>
-        <div><strong>Founder-led</strong><span>Boutique delivery model</span></div>
-        <div><strong>Frameworks</strong><span>ISO 27001 · CPS 230 · VPDSS · ISO/IEC 42001</span></div>
-        <div><strong>Platforms</strong><span>ProcessUnity · 6clicks · UpGuard · ServiceNow VRM</span></div>
-      </div>
-    </section>
+      <div class="container metrics reveal" aria-label="Practice summary"><div><strong>Vendor-neutral</strong><span>No resale, no commissions, no sales quota</span></div><div><strong>Founder-led</strong><span>The person who scopes it delivers it</span></div><div><strong>Australia-wide</strong><span>Melbourne-based, working with SMEs in every state</span></div><div><strong>End to end</strong><span>From choosing a supplier to paying them</span></div></div></section>
 
-    <section class="practice section-pad" id="practice">
-      <div class="container">
-        <div class="section-lead reveal">
-          <div>
-            <p class="eyebrow">Practice</p>
-            <h2>Three lanes — practised as <em>one coherent discipline.</em></h2>
-          </div>
-        </div>
+    <section class="sectors section-pad" id="problem"><div class="container"><div class="section-lead reveal"><div><p class="eyebrow">The problem</p><h2>Growing businesses buy a lot. <em>Few have anyone managing it.</em></h2></div></div><div class="sector-grid"><article class="sector-card reveal"><div class="sector-card-head"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 2h9l4 4v16H6zM15 2v5h5M9 12h7M9 16h7"/></svg></div><h3>Suppliers and contracts live everywhere.</h3><p>Agreements sit in inboxes, shared drives and someone's head. When a question comes up — what are we paying, when does it renew, who signed it — nobody can answer quickly.</p></article><article class="sector-card reveal"><div class="sector-card-head"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg></div><h3>Costs creep while renewals roll over.</h3><p>Auto-renewals, unused licences and price rises slip through because no one is watching the calendar or benchmarking the market. The leakage is quiet but it adds up.</p></article><article class="sector-card reveal"><div class="sector-card-head"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16M4 12h12M4 19h8M16 18l2 2 4-5"/></svg></div><h3>Supplier risk only shows up when it bites.</h3><p>A key supplier fails, a data breach starts with a vendor, or a customer asks for proof of your supply chain practices. Without a simple view of who matters most, every surprise becomes a scramble.</p></article></div></div></section>
+<section class="practice section-pad" id="practice"><div class="container"><div class="section-lead reveal"><div><p class="eyebrow">Services</p><h2>Four services — <em>one accountable partner.</em></h2><p>On tap, as a service: procurement, sourcing, commercial management, VMO and PMO as a service (PMOaaS).</p></div></div><div class="practice-grid"><article class="practice-card reveal" id="service-procurement"><div class="practice-card-top"><div class="icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 2h9l4 4v16H6zM15 2v5h5M9 12h7M9 16h7"/></svg></div></div><p class="card-index">01 · Lead service</p><h3>Procurement &amp; vendor management as a service.</h3><p>A senior procurement and commercial lead on call, without the full-time hire — an ongoing service, not a framework handed over and left behind. We cover strategy, sourcing, contracts, suppliers and reporting, and stay through implementation so savings and controls stick.</p><ul class="tag-list"><li>Procurement as a service</li><li>Sourcing as a service</li><li>Commercial management as a service</li><li>VMO as a service</li><li>Category management</li><li>Telco &amp; licence advice</li><li>Modern slavery reporting</li></ul><button class="practice-toggle" type="button" aria-expanded="false" aria-controls="capability-0" data-practice-toggle><span>View capability</span><b aria-hidden="true">+</b></button><div class="practice-detail" id="capability-0" hidden><h4>Procurement as a service</h4><ul><li>Procurement strategy, policy and simple approval rules</li><li>Category plans for each major area of spend</li><li>Procurement health checks and maturity uplift</li></ul><h4>Sourcing as a service</h4><ul><li>Market engagement, quotes and tenders run end to end</li><li>Negotiation and better commercial terms</li><li>Spend analysis by category and cost centre, with total cost of ownership</li><li>Independent software licence, renewal and cloud cost advice</li><li>Telco bill and contract audits, mobile fleet reviews and carrier renegotiation</li></ul><h4>Commercial management &amp; VMO as a service</h4><ul><li>A part-time vendor management office (VMO) run for you</li><li>Contract register, renewals, variations and disputes</li><li>Vendor performance scorecards, KPIs and corrective action plans</li><li>Supplier relationship management and escalations</li><li>Vendor risk checks, onboarding and exits — sized for your business</li></ul><h4>Modern slavery &amp; responsible sourcing</h4><ul><li>Modern slavery statements for businesses required to report</li><li>Answering modern slavery and ESG questionnaires from large customers</li><li>Supplier risk mapping, due diligence and remediation steps</li><li>Social and sustainable procurement commitments in tenders</li></ul><p>How it runs: plan, build the framework, implement with your team, uplift capability, then report on results.</p><a class="text-link service-enquiry" data-service="0" href="#engage">Enquire about this →</a></div></article><article class="practice-card reveal" id="service-supply"><div class="practice-card-top"><div class="icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg></div></div><p class="card-index">02</p><h3>Supply chain &amp; international sourcing.</h3><p>Practical help to buy from overseas, sell overseas and keep goods moving. We find and vet suppliers, work out the true landed cost and reduce your reliance on any single supplier or country.</p><ul class="tag-list"><li>Import &amp; export</li><li>Overseas sourcing</li><li>Landed cost</li><li>Supplier backup</li></ul><button class="practice-toggle" type="button" aria-expanded="false" aria-controls="capability-1" data-practice-toggle><span>View capability</span><b aria-hidden="true">+</b></button><div class="practice-detail" id="capability-1" hidden><h4>Service focus</h4><ul><li>Overseas supplier sourcing and vetting</li><li>Import and export support</li><li>True landed cost</li><li>Supplier and country diversification</li></ul><a class="text-link service-enquiry" data-service="1" href="#engage">Enquire about this →</a></div></article><article class="practice-card reveal" id="service-pmo"><div class="practice-card-top"><div class="icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h16M4 12h12M4 19h8M16 18l2 2 4-5"/></svg></div></div><p class="card-index">03</p><h3>Project governance — PMO as a service (PMOaaS).</h3><p>Projects that involve suppliers tend to drift. We set up the plan, the reporting and supplier accountability, then keep watch — so you know where the time and money are going.</p><ul class="tag-list"><li>PMOaaS</li><li>Project reporting</li><li>Supplier delivery</li><li>Budget tracking</li></ul><button class="practice-toggle" type="button" aria-expanded="false" aria-controls="capability-2" data-practice-toggle><span>View capability</span><b aria-hidden="true">+</b></button><div class="practice-detail" id="capability-2" hidden><h4>Service focus</h4><ul><li>Project planning and reporting</li><li>Supplier delivery and accountability</li><li>Budget tracking</li></ul><a class="text-link service-enquiry" data-service="2" href="#engage">Enquire about this →</a></div></article><article class="practice-card reveal" id="service-systems"><div class="practice-card-top"><div class="icon-wrap" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2 20 5v6c0 5.1-3.4 9.4-8 11-4.6-1.6-8-5.9-8-11V5l8-3Z M9 12l2 2 4-4"/></svg></div></div><p class="card-index">04</p><h3>Secure systems, AI &amp; compliance.</h3><p>Modern, secure tools and practical AI — without the jargon. We help you work out where AI genuinely saves time, choose the right tools, contract them well and oversee a secure rollout with vetted technical partners. Then we put simple governance in place so your data stays protected and customers and insurers can see you take it seriously.</p><ul class="tag-list"><li>AI adoption</li><li>Tool selection</li><li>Secure implementation</li><li>AI governance</li><li>Policy pack</li><li>Technology risk</li></ul><button class="practice-toggle" type="button" aria-expanded="false" aria-controls="capability-3" data-practice-toggle><span>View capability</span><b aria-hidden="true">+</b></button><div class="practice-detail" id="capability-3" hidden><h4>Service focus</h4><ul><li>Identify useful AI adoption opportunities</li><li>Independent tool selection and contracting</li><li>Secure rollout with vetted technical partners</li><li>AI governance, policy and technology risk</li></ul><a class="text-link service-enquiry" data-service="3" href="#engage">Enquire about this →</a></div></article></div></div></section>
 
-        <div class="practice-grid">
-          <article class="practice-card reveal">
-            <div class="practice-card-top">
-              <div class="icon-wrap" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M12 2 20 5v6c0 5.1-3.4 9.4-8 11-4.6-1.6-8-5.9-8-11V5l8-3Z"/><path d="m8.8 12 2.1 2.1 4.4-4.6"/></svg>
-              </div>
-            </div>
-            <p class="card-index">Cyber GRC</p>
-            <h3>Governance, risk &amp; control programs that survive scrutiny.</h3>
-            <p>Designed and delivered against ISO 27001, NIST CSF, VPDSS and APRA CPS 230. From program build to platform selection, evidence uplift and audit-ready operating models.</p>
-            <ul class="tag-list"><li>ISO 27001</li><li>VPDSS</li><li>NIST CSF</li><li>CPS 230</li><li>Audit uplift</li></ul>
-            <button class="practice-toggle" type="button" aria-expanded="false" data-practice-toggle>
-              <span>View capability</span><b aria-hidden="true">+</b>
-            </button>
-            <div class="practice-detail" hidden>
-              <span>Typical focus</span>
-              <p>Program build · Evidence uplift · Audit-ready operating model</p>
-            </div>
-          </article>
+    <section class="approach section-pad" id="approach"><div class="container approach-grid"><div class="approach-intro"><div class="section-lead reveal"><div><p class="eyebrow">Built for growth</p><h2>Commercial expertise that helps you <em>scale with confidence.</em></h2></div></div><p>Most SMEs outgrow their buying, contracts and technology before they notice. Kopac brings big-organisation commercial discipline and business acumen at a size and price that fits — so your operations keep pace with your growth potential.</p><a class="text-link" href="#engagements">How an engagement works →</a></div><div class="principles"><article class="principle principle--lead"><div><h3>Scale without the growing pains</h3><p>Supplier arrangements, contracts and processes that still work at twice your current size — not just today's.</p></div><span class="principle-arrow" aria-hidden="true">↗</span></article><article class="principle principle--framework"><div><h3>Protect your margin as you grow</h3><p>Better terms, fewer surprises at renewal, and spend you can see — so more of each new dollar of revenue reaches the bottom line.</p></div><span class="principle-arrow" aria-hidden="true">↗</span></article><article class="principle principle--integrated"><div><h3>Modernise your technology stack</h3><p>Uplift your systems, tools and AI capability to meet what customers, insurers and staff now expect — chosen on value, rolled out securely.</p></div><span class="principle-arrow" aria-hidden="true">↗</span></article><article class="principle principle--sme"><div><h3>Decisions backed by commercial judgement</h3><p>A finance-trained view of cost, risk and return on every sourcing, technology and project decision, explained in plain English.</p></div><span class="principle-arrow" aria-hidden="true">↗</span></article></div></div></section>
 
-          <article class="practice-card reveal reveal-delay-1">
-            <div class="practice-card-top">
-              <div class="icon-wrap" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><circle cx="8" cy="8" r="3"/><circle cx="17" cy="7" r="2.5"/><path d="M2.5 20v-2a5.5 5.5 0 0 1 11 0v2M13 13.4a4.7 4.7 0 0 1 8.5 2.8V20"/></svg>
-              </div>
-            </div>
-            <p class="card-index">Third-Party &amp; Supply</p>
-            <h3>TPRM that connects cyber, commercial and supply chain risk.</h3>
-            <p>Operating models, intake design, due diligence and ongoing monitoring across critical suppliers and Material Service Providers, with Modern Slavery obligations addressed in the same lane.</p>
-            <ul class="tag-list"><li>TPRM</li><li>MSPs</li><li>Modern Slavery</li><li>Supplier tiering</li><li>Concentration risk</li></ul>
-            <button class="practice-toggle" type="button" aria-expanded="false" data-practice-toggle>
-              <span>View capability</span><b aria-hidden="true">+</b>
-            </button>
-            <div class="practice-detail" hidden>
-              <span>Typical focus</span>
-              <p>Intake design · Due diligence · Ongoing monitoring</p>
-            </div>
-          </article>
+    <section class="featured section-pad" id="engagements"><div class="container featured-grid"><div class="featured-copy reveal"><div class="section-lead"><div><p class="eyebrow">How an engagement works</p><h2 class="featured-title"><span>Three stages, one principal,</span><em>no surprises.</em></h2></div></div><p class="offer-label">Strategy · Analysis · Rollout</p><h3>A clear path from first conversation to changes that stick.</h3><p>Every engagement follows the same simple shape. We agree what success looks like, test it against your real numbers, contracts and suppliers, then put the changes in place with your team — so the value lands in the business, not in a report.</p><div class="milestone"><span>Fixed scope</span><strong>Agreed before work begins</strong></div><a class="button button-primary" href="#engage">Start with a scoping conversation →</a></div><div class="featured-panel readiness-panel reveal reveal-delay-1"><div class="blueprint-grid" aria-hidden="true"></div><div class="readiness-header"><div><p>Engagement path</p><span>How the work runs</span></div><span class="readiness-status"><i></i> Founder-led</span></div><div class="readiness-visual"><div class="readiness-core" data-parallax="-6"><span>From brief</span><strong>Results</strong><small>that stick</small></div><ol class="readiness-path" aria-label="Engagement stages"><li><div><strong>01 · Strategy</strong><small>Understand your goals, constraints and priorities. Agree scope, outcomes and a fixed fee.</small></div></li><li><div><strong>02 · Analysis</strong><small>Review spend, contracts, suppliers, projects and risks. Find gaps and quick wins, with clear recommendations.</small></div></li><li><div><strong>03 · Rollout</strong><small>Implement alongside your team — new processes, templates and supplier changes — then hand over cleanly.</small></div></li></ol></div><div class="readiness-footer"><span>Scoping call · 30 minutes</span><span>Proposal · within 5 business days</span></div></div></div></section>
 
-          <article class="practice-card reveal reveal-delay-2">
-            <div class="practice-card-top">
-              <div class="icon-wrap" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M6 2h9l4 4v16H6z"/><path d="M15 2v5h5M9 12h7M9 16h7"/></svg>
-              </div>
-            </div>
-            <p class="card-index">Commercial &amp; Vendor</p>
-            <h3>Procurement, contract and vendor strategy with operational teeth.</h3>
-            <p>Sourcing strategy, vendor evaluation, contract reviews against modern SaaS SLA benchmarks and category management, including ICT asset and licence optimisation.</p>
-            <ul class="tag-list"><li>Sourcing</li><li>SLA review</li><li>Vendor evaluation</li><li>ITAM / SAM</li><li>Category strategy</li></ul>
-            <button class="practice-toggle" type="button" aria-expanded="false" data-practice-toggle>
-              <span>View capability</span><b aria-hidden="true">+</b>
-            </button>
-            <div class="practice-detail" hidden>
-              <span>Typical focus</span>
-              <p>Sourcing strategy · Contract review · Licence optimisation</p>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
+    <section class="sectors section-pad" id="sectors"><div class="container"><div class="section-lead reveal"><div><p class="eyebrow">Industries</p><h2>Sector experience <em>where it counts.</em></h2></div></div><div class="sector-grid"><article class="sector-card reveal"><div class="sector-card-head"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 2h9l4 4v16H6zM15 2v5h5M9 12h7M9 16h7"/></svg></div><h3>Construction</h3><p>Subcontractor and supplier management, materials sourcing, contract variations and project governance.</p></article><article class="sector-card reveal"><div class="sector-card-head"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg></div><h3>Healthcare</h3><p>Medical consumables and equipment sourcing, supplier compliance, and secure clinical and practice systems.</p></article><article class="sector-card reveal"><div class="sector-card-head"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16M4 12h12M4 19h8M16 18l2 2 4-5"/></svg></div><h3>Real estate</h3><p>Property services contracts, facilities suppliers, technology platforms and privacy-ready data handling.</p></article><article class="sector-card reveal"><div class="sector-card-head"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2 20 5v6c0 5.1-3.4 9.4-8 11-4.6-1.6-8-5.9-8-11V5l8-3Z M9 12l2 2 4-4"/></svg></div><h3>Government &amp; councils</h3><p>Procurement and contract management support aligned with public-sector probity, panels and reporting.</p></article><article class="sector-card reveal"><div class="sector-card-head"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 2h9l4 4v16H6zM15 2v5h5M9 12h7M9 16h7"/></svg></div><h3>Farming &amp; agriculture</h3><p>Inputs and equipment sourcing, export readiness, freight and supply chain resilience for growers and producers.</p></article><article class="sector-card reveal"><div class="sector-card-head"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg></div><h3>Hospitality</h3><p>Food and beverage supplier management, cost control, equipment contracts and point-of-sale technology.</p></article><article class="sector-card reveal"><div class="sector-card-head"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 5h16M4 12h12M4 19h8M16 18l2 2 4-5"/></svg></div><h3>Financial &amp; advisory services</h3><p>Vendor and outsourcing risk, software and AI governance, and supplier due diligence for firms holding client data.</p></article><article class="sector-card reveal"><div class="sector-card-head"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2 20 5v6c0 5.1-3.4 9.4-8 11-4.6-1.6-8-5.9-8-11V5l8-3Z M9 12l2 2 4-4"/></svg></div><h3>Import &amp; export</h3><p>Overseas supplier sourcing and vetting, landed cost, trade terms, freight planning and modern slavery due diligence for importers and exporters.</p></article></div><div class="section-lead reveal" style="margin-top:2rem"><div><h3>Not on the list?</h3><p>The commercial basics are the same in most industries. Tell us about yours.</p><a class="text-link" href="#engage">Start a conversation →</a></div></div></div></section>
 
-    <section class="approach section-pad" id="approach">
-      <div class="container approach-grid">
-        <div class="approach-intro">
-          <div class="section-lead reveal">
-            <div>
-              <p class="eyebrow">Approach</p>
-              <h2>A practice built deliberately small, so the work stays deliberate.</h2>
-            </div>
-          </div>
-          <p>The person who scopes the engagement is the person who delivers it. No staffing pyramids, junior-led handovers or recycled deliverables.</p>
-          <a class="text-link" href="#engage">Begin a scoping conversation <span aria-hidden="true">→</span></a>
-        </div>
+    <section class="sectors section-pad" id="about"><div class="container"><div class="section-lead reveal"><div><p class="eyebrow">Why Kopac</p><h2>Senior expertise, <em>without the senior-firm overhead.</em></h2></div></div><div class="comparison-list"><article class="comparison-row reveal"><h3>Independence</h3><div class="comparison-cell"><strong>In-house</strong><p>Relies on what vendors and resellers say</p></div><div class="comparison-cell"><strong>Large firm</strong><p>May hold alliances with the vendors they recommend</p></div><div class="comparison-cell comparison-kopac"><strong>Kopac</strong><p>Vendor-neutral — no resale, no commissions, no sales quota</p></div></article><article class="comparison-row reveal"><h3>Who does the work</h3><div class="comparison-cell"><strong>In-house</strong><p>Busy staff, alongside their day job</p></div><div class="comparison-cell"><strong>Large firm</strong><p>Partner sells it, junior team delivers</p></div><div class="comparison-cell comparison-kopac"><strong>Kopac</strong><p>The principal who scopes it, start to finish</p></div></article><article class="comparison-row reveal"><h3>Time to get started</h3><div class="comparison-cell"><strong>In-house</strong><p>Whenever there's capacity</p></div><div class="comparison-cell"><strong>Large firm</strong><p>Weeks of proposals and onboarding</p></div><div class="comparison-cell comparison-kopac"><strong>Kopac</strong><p>Scoping call this week, proposal within five business days</p></div></article><article class="comparison-row reveal"><h3>How you pay</h3><div class="comparison-cell"><strong>In-house</strong><p>Hidden cost in staff hours and missed savings</p></div><div class="comparison-cell"><strong>Large firm</strong><p>Day rates that run with the scope</p></div><div class="comparison-cell comparison-kopac"><strong>Kopac</strong><p>Fixed fee, monthly retainer, or fees linked to verified savings</p></div></article><article class="comparison-row reveal"><h3>What you keep</h3><div class="comparison-cell"><strong>In-house</strong><p>Whatever was written down</p></div><div class="comparison-cell"><strong>Large firm</strong><p>A framework, then they move on</p></div><div class="comparison-cell comparison-kopac"><strong>Kopac</strong><p>Working templates, registers and processes your team owns</p></div></article></div><div class="sector-grid" style="margin-top:2rem"><article class="sector-card reveal"><h3>Independent advice</h3><p>No resale, no commissions and no implementation work to protect — so our only interest is the right outcome for you.</p></article><article class="sector-card reveal"><h3>A service, not a handover</h3><p>We run vendor management with you month to month, rather than designing a framework and leaving.</p></article><article class="sector-card reveal"><h3>Risk sized for your business</h3><p>Practical supplier and technology risk checks built for SMEs, not adapted from banking-sector frameworks.</p></article><article class="sector-card reveal"><h3>Finance-trained judgement</h3><p>Total cost of ownership, return on investment and verified savings — the commercial numbers behind every technology and supplier decision.</p></article></div></div></section>
 
-        <div class="principles">
-          <article class="principle principle--lead">
-            <div><h3>Practitioner-led, end to end.</h3><p>The principal remains accountable from initial brief through to final artefact.</p></div><span class="principle-arrow" aria-hidden="true">↗</span>
-          </article>
-          <article class="principle principle--framework">
-            <div><h3>Frameworks, not theatre.</h3><p>ISO 27001, CPS 230, VPDSS and ISO/IEC 42001 are applied as operating disciplines, not decorative slideware.</p></div><span class="principle-arrow" aria-hidden="true">↗</span>
-          </article>
-          <article class="principle principle--integrated">
-            <div><h3>Cyber, commercial &amp; supply, in one room.</h3><p>The risks, contracts and supplier relationships are already connected in your business. The advice should be too.</p></div><span class="principle-arrow" aria-hidden="true">↗</span>
-          </article>
-          <article class="principle principle--sme">
-            <div><h3>Sized for SMEs and the State.</h3><p>Calibrated to Australian SMEs, Victorian Government delivery realities and mid-market operating tempo.</p></div><span class="principle-arrow" aria-hidden="true">↗</span>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="featured section-pad" id="engagements">
-      <div class="container featured-grid">
-        <div class="featured-copy reveal">
-          <div class="section-lead">
-            <div>
-              <p class="eyebrow">Featured engagement</p>
-              <h2 class="featured-title"><span>CPS 230 readiness, framed</span><em>for Non-Traditional Service Providers.</em></h2>
-            </div>
-          </div>
-          <p class="offer-label">Active offering · APRA CPS 230</p>
-          <h3>Operational resilience uplift, calibrated to your material service providers.</h3>
-          <p>A staged readiness program for entities and their suppliers preparing for APRA's expanded scope under CPS 230 — covering critical operations mapping, tolerance setting, supplier classification, scenario testing and the evidence model expected of NTSPs.</p>
-          <div class="milestone"><span>Regulatory milestone</span><strong>1 July 2026 · Full compliance</strong></div>
-          <a class="button button-primary" href="#engage">Discuss CPS 230 <span aria-hidden="true">→</span></a>
-        </div>
-
-        <div class="featured-panel readiness-panel reveal reveal-delay-1">
-          <div class="blueprint-grid" aria-hidden="true"></div>
-          <div class="readiness-header">
-            <div><p>CPS 230</p><span>Operational risk management</span></div>
-            <span class="readiness-status"><i></i> Active offering</span>
-          </div>
-
-          <div class="readiness-visual">
-            <div class="readiness-core" data-parallax="-6">
-              <span>Operational</span>
-              <strong>Resilience</strong>
-              <small>by design</small>
-            </div>
-
-            <ol class="readiness-path" aria-label="CPS 230 readiness pathway">
-              <li><div><strong>Map</strong><small>Critical operations</small></div></li>
-              <li><div><strong>Classify</strong><small>Material providers</small></div></li>
-              <li><div><strong>Test</strong><small>Scenarios &amp; tolerances</small></div></li>
-              <li><div><strong>Evidence</strong><small>Defensible operating model</small></div></li>
-            </ol>
-          </div>
-
-          <div class="readiness-footer">
-            <span>NTSP Readiness · Q3 FY26</span>
-            <span>Melbourne · Australia</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="sectors section-pad" id="sectors">
-      <div class="container">
-        <div class="section-lead reveal">
-          <div>
-            <p class="eyebrow">Sectors</p>
-            <h2>Where the practice <em>operates best.</em></h2>
-          </div>
-        </div>
-
-        <div class="sector-grid">
-          <article class="sector-card reveal">
-            <div class="sector-card-head"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 21h18M5 21V9l7-5 7 5v12M9 21v-6h6v6"/></svg></div>
-            <h3>Victorian Government</h3>
-            <p>Departments and agencies operating under VPDSF / VPDSS — vendor assurance, supply chain risk, procurement and ICT advisory.</p>
-            <div class="sector-focus"><span>Vendor assurance</span><span>Procurement</span><span>ICT advisory</span></div>
-          </article>
-          <article class="sector-card reveal reveal-delay-1">
-            <div class="sector-card-head"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h16v16H4zM8 9h8M8 13h5M8 17h8"/></svg></div>
-            <h3>Regulated Entities</h3>
-            <p>APRA-regulated organisations and their material service providers preparing for CPS 230, with cross-cutting GRC needs.</p>
-            <div class="sector-focus"><span>APRA</span><span>CPS 230</span><span>Material providers</span></div>
-          </article>
-          <article class="sector-card reveal reveal-delay-2">
-            <div class="sector-card-head"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2 5 6v6c0 4.4 2.8 8.1 7 10 4.2-1.9 7-5.6 7-10V6l-7-4ZM9 12h6M12 9v6"/></svg></div>
-            <h3>Critical Infrastructure</h3>
-            <p>SOCI-relevant operators across emergency services, utilities and public safety — risk uplift, supplier assurance, asset and identity controls.</p>
-            <div class="sector-focus"><span>SOCI</span><span>Supplier assurance</span><span>Identity controls</span></div>
-          </article>
-          <article class="sector-card reveal reveal-delay-3">
-            <div class="sector-card-head"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 20V8l8-4 8 4v12M8 12h8M8 16h8"/></svg></div>
-            <h3>Australian SMEs</h3>
-            <p>Mid-market businesses scaling through compliance gates — ISO 27001, supplier risk programs and procurement maturity uplift.</p>
-            <div class="sector-focus"><span>ISO 27001</span><span>Supplier risk</span><span>Procurement maturity</span></div>
-          </article>
-        </div>
-
-        <blockquote class="pull-quote reveal">
-          <span>“</span>
-          <p>A boutique brief is a precise brief — every hour reaches the work.</p>
-          <cite>Practice Principle, Kopac Advisory</cite>
-        </blockquote>
-      </div>
-    </section>
-
-    <section class="about section-pad" id="about">
-      <div class="container about-grid">
-        <div class="reveal">
-          <div class="section-lead">
-            <div>
-              <p class="eyebrow">About the practice</p>
-              <h2>Advice built to be auditable, defensible and useful after the engagement closes.</h2>
-            </div>
-          </div>
-        </div>
-        <div class="about-copy reveal reveal-delay-1">
-          <p>Kopac integrates cyber, commercial and supply chain disciplines because most operational failures do not sit neatly inside one organisational chart.</p>
-          <p>The practice works with leaders who need practical decisions, clear artefacts and an honest view of what matters now, what can wait and what cannot be wrong.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="insights section-pad" id="insights">
-      <div class="container">
-        <div class="insights-header reveal">
-          <div class="section-lead">
-            <div><p class="eyebrow">Insights</p><h2>Practical notes from the work.</h2></div>
-          </div>
-          <div class="insights-tools">
-            <a class="text-link" href="#engage">Request a briefing <span aria-hidden="true">→</span></a>
-            <div class="insight-controls" aria-label="Insights carousel controls">
-              <button class="insight-arrow" type="button" data-insight-prev aria-label="Show previous insight">←</button>
-              <button class="insight-arrow" type="button" data-insight-next aria-label="Show next insight">→</button>
-            </div>
-          </div>
-        </div>
-        <div class="insight-carousel" data-insight-carousel tabindex="0" aria-label="Five Kopac Advisory insights. Three cards are visible on desktop. The carousel advances automatically; hover to pause or use the arrow buttons.">
-          <div class="insight-track" data-insight-track>
-            <article class="insight-card reveal">
-              <div class="insight-media"><img src="assets/insight-cyber-grc.svg" alt="Abstract shield and control pathways representing cyber governance" loading="lazy" /></div>
-              <div class="insight-body"><p>Cyber GRC</p><h3>What “audit ready” should mean before the auditors arrive.</h3><a href="#engage">Read briefing <span>↗</span></a></div>
-            </article>
-            <article class="insight-card reveal reveal-delay-1">
-              <div class="insight-media"><img src="assets/insight-third-party.svg" alt="Connected supplier network representing third-party risk" loading="lazy" /></div>
-              <div class="insight-body"><p>Third-Party Risk</p><h3>Supplier tiering that reflects operational consequence, not spend alone.</h3><a href="#engage">Read briefing <span>↗</span></a></div>
-            </article>
-            <article class="insight-card reveal reveal-delay-2">
-              <div class="insight-media"><img src="assets/insight-commercial.svg" alt="Contract and performance metrics representing SaaS commercial strategy" loading="lazy" /></div>
-              <div class="insight-body"><p>Commercial</p><h3>Why modern SaaS contracts need more than a standard SLA schedule.</h3><a href="#engage">Read briefing <span>↗</span></a></div>
-            </article>
-            <article class="insight-card reveal">
-              <div class="insight-media"><img src="assets/insight-resilience.svg" alt="Resilience rings and critical pathways representing operational resilience" loading="lazy" /></div>
-              <div class="insight-body"><p>Operational Resilience</p><h3>Turning CPS 230 scenario testing into evidence, not theatre.</h3><a href="#engage">Read briefing <span>↗</span></a></div>
-            </article>
-            <article class="insight-card reveal reveal-delay-1">
-              <div class="insight-media"><img src="assets/insight-ai-governance.svg" alt="AI system and governance checkpoints representing responsible AI" loading="lazy" /></div>
-              <div class="insight-body"><p>AI Governance</p><h3>Where ISO/IEC 42001 fits inside an existing risk and control environment.</h3><a href="#engage">Read briefing <span>↗</span></a></div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
+    <section class="sectors section-pad" id="insights"><div class="container"><div class="section-lead reveal"><div><p class="eyebrow">Ways to work together</p><h2>Start with one thing. <em>Extend when it proves its value.</em></h2></div></div><div class="sector-grid"><article class="sector-card reveal"><div class="sector-card-head"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 2h9l4 4v16H6zM15 2v5h5M9 12h7M9 16h7"/></svg></div><h3>Supplier &amp; contract health check — entry point</h3><p>A short, fixed-fee review of your top suppliers, contracts, software subscriptions and telco bills. You get a clear picture of spend, renewal dates, key risks and the quick wins worth acting on first.</p></article><article class="sector-card reveal"><div class="sector-card-head"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18M12 3c5 5 5 13 0 18"/></svg></div><h3>Monthly retainer — lead offer</h3><p>Your fractional head of procurement. A set number of days each month covering procurement, category, contract and vendor management — with project governance added when you need it.</p></article></div><a class="button button-primary" style="margin-top:2rem" href="#engage">Discuss an engagement →</a></div></section>
 
     <section class="engage section-pad" id="engage">
       <div class="container engage-grid">
@@ -330,11 +86,11 @@
               <h2>Begin with a scoping conversation, not a sales call.</h2>
             </div>
           </div>
-          <p>Most engagements start with a 30-minute confidential discussion to test the brief. Where there is a fit, you receive a fixed-scope proposal within five business days. Where there isn't, you receive an honest referral.</p>
+          <p>Start with a 30-minute scoping conversation. We agree the scope and outcomes before work begins, with a proposal within five business days.</p>
 
           <div class="contact-list">
             <a class="contact-email" href="mailto:hello@kopacadvisory.com.au?subject=Kopac%20Advisory%20enquiry"><span>Direct</span><strong>hello@kopacadvisory.com.au</strong><b>→</b></a>
-            <a href="#"><span>LinkedIn</span><strong>in/kopac-advisory</strong><b>→</b></a>
+            
             <a href="https://maps.google.com/?q=Melbourne+Victoria+3000" target="_blank" rel="noreferrer"><span>Office</span><strong>Melbourne · Victoria · 3000</strong><b>→</b></a>
           </div>
         </div>
@@ -376,10 +132,10 @@
               <div class="select-wrap">
                 <select id="practice-area" name="practice-area" required>
                   <option value="" selected disabled>Choose a practice area</option>
-                  <option>Cyber GRC</option>
-                  <option>Third-Party &amp; Supply Chain</option>
-                  <option>Commercial &amp; Vendor</option>
-                  <option>CPS 230 Readiness</option>
+                  <option>Procurement &amp; Vendor Management</option>
+                  <option>Supply Chain &amp; International Sourcing</option>
+                  <option>Project Governance</option>
+                  <option>Secure Systems, AI &amp; Compliance</option>
                   <option>Other / Not sure yet</option>
                 </select>
                 <span aria-hidden="true">⌄</span>
@@ -408,16 +164,16 @@
     <div class="container footer-grid">
       <div>
         <a class="brand footer-brand" href="#top">KOPAC ADVISORY</a>
-        <p>Cyber, commercial and supply chain counsel — practised from Melbourne.</p>
+        <p>Procurement, supply chain and project partner for Australian SMEs — based in Melbourne.</p>
       </div>
-      <div><h3>Practice</h3><a href="#practice">Cyber GRC</a><a href="#practice">Third-Party Risk</a><a href="#practice">Vendor &amp; Commercial</a><a href="#engagements">CPS 230 Readiness</a></div>
-      <div><h3>Firm</h3><a href="#approach">Approach</a><a href="#sectors">Sectors</a><a href="#engage">Engage</a><a href="#insights">Insights</a></div>
+      <div><h3>Services</h3><a href="#service-procurement">Procurement &amp; Vendor Management</a><a href="#service-supply">Supply Chain &amp; International Sourcing</a><a href="#service-pmo">Project Governance</a><a href="#service-systems">Secure Systems, AI &amp; Compliance</a></div>
+      <div><h3>Firm</h3><a href="#approach">Approach</a><a href="#sectors">Sectors</a><a href="#engage">Engage</a><a href="#insights">Ways to work</a></div>
       <div><h3>Contact</h3><a class="footer-email" href="mailto:hello@kopacadvisory.com.au?subject=Kopac%20Advisory%20enquiry">hello@kopacadvisory.com.au</a><p>Melbourne, VIC 3000<br />Australia</p></div>
     </div>
     <div class="container footer-bottom">
-      <span>© <span id="year"></span> Kopac Advisory Pty Ltd · ABN 00 000 000 000</span>
+      <span>© <span id="year"></span> Kopac Advisory</span>
       <span>Commercial-in-confidence — always</span>
     </div>
   </footer>
-</body>
+<script>document.querySelectorAll('.service-enquiry').forEach(a=>a.addEventListener('click',()=>{const field=document.getElementById('practice-area');if(field)field.selectedIndex=Number(a.dataset.service)+1;}));</script></body>
 </html>
