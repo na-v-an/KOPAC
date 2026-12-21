@@ -92,6 +92,13 @@ w.scrollTo({top:0,behavior:'instant'})
 if(anchor)requestAnimationFrame(()=>jump(anchor))
 let style=d.createElement('style');d.head.append(style)
 style.textContent=`
+body .site-header .nav-wrap{display:flex!important;align-items:center;flex-wrap:nowrap;justify-content:space-between;gap:clamp(10px,2vw,32px)}
+body .site-header .nav-wrap .nav-cta{display:inline-flex!important;flex:none;white-space:nowrap;width:auto!important}
+body .site-header .mega-trigger{white-space:nowrap}
+@media(min-width:1025px){body .site-header .nav-wrap .menu-toggle{display:none!important}body .site-header #primary-nav{display:flex!important}}
+@media(max-width:1024px){body .site-header .nav-wrap .menu-toggle{order:-1;flex:none;margin-left:-8px}body .site-header .nav-wrap .brand{margin-right:auto}body .site-header .nav-wrap .nav-cta{min-height:40px;padding:0 12px;font-size:.68rem}}
+@media(max-width:380px){body .site-header .nav-wrap{width:94%;gap:6px}body .site-header .nav-wrap .brand{font-size:1rem;letter-spacing:.1em}}
+
 html body .hero{background:${['linear-gradient(120deg,#fff,#edf5ff)','radial-gradient(#cdddf0 .7px,transparent .8px) 0 0/18px 18px,#f9fcff','linear-gradient(100deg,#fff 62%,#edf5ff 62%)','linear-gradient(white,#f3f8ff)','white'][n%5]}!important;padding:clamp(28px,4vw,72px) 0!important}
 body .hero:before,body .hero:after,.mega-chevron{display:none!important}
 body .hero .hero-grid{display:grid!important;grid-template-columns:1.12fr 1fr!important;gap:32px!important;align-items:center}
